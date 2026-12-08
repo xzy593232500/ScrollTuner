@@ -48,7 +48,7 @@
 仅需安装 Xcode Command Line Tools（`xcode-select --install`），无需完整 Xcode：
 
 ```bash
-git clone https://github.com/<你的用户名>/ScrollTuner.git
+git clone https://github.com/xzy593232500/ScrollTuner.git
 cd ScrollTuner
 chmod +x build.sh
 ./build.sh
